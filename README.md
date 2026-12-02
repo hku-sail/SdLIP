@@ -86,11 +86,11 @@ SdLIP-8B (Qwen3-8B) fine-tuned on 800K spatial data, compared with SenseNova-SI-
 | BLINK | 54.1 | **61.9** | 37.9 |
 | SITE | 33.0 | **49.6** | 36.1 |
 
-### Controlled Comparison of Frozen Vision Encoders
+### Controlled Comparison of Frozen Vision Encoders on 32 benchmarks
 
 All four encoders are frozen and evaluated under the same recipe. Higher is better except AbsRel (↓).
 
-**Spatial intelligence**
+**Spatial intelligence (8 Spatial benchmarks)**
 
 | Benchmark | SigLIP2 | DINOv3 | WebSSL | SdLIP |
 | --- | ---: | ---: | ---: | ---: |
@@ -126,7 +126,7 @@ All four encoders are frozen and evaluated under the same recipe. Higher is bett
 | CV-Bench 2D | **73.0** | 68.2 | 51.9 | 70.4 |
 | CV-Bench 3D | 70.3 | 67.8 | 53.4 | **73.5** |
 
-**Robotic intelligence (LIBERO success rate, CALVIN)**
+**Robotic intelligence (LIBERO and CALVIN)**
 
 | Benchmark | SigLIP2 | DINOv3 | WebSSL | SdLIP |
 | --- | ---: | ---: | ---: | ---: |
