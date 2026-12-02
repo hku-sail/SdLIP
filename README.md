@@ -73,7 +73,7 @@ Inspired by the ventral "what" and dorsal "where" pathways in the brain, SdLIP a
 
 ### Spatial Intelligence (after spatial SFT)
 
-SdLIP-8B (Qwen3-8B) fine-tuned on 800K spatial data, compared with SenseNova-SI-Qwen3-VL-8B and Cambrian-S-7B.
+SdLIP-256px-Qwen3-8B-SI fine-tuned on the SenseNova-SI-8M dataset, compared with SenseNova-SI-Qwen3-VL-8B and Cambrian-S-7B.
 
 | Benchmark | SdLIP-8B | SenseNova-SI-Qwen3-VL-8B | Cambrian-S-7B |
 | --- | ---: | ---: | ---: |
