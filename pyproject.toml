@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdlip"
+version = "1.0.0"
+description = "SdLIP: Side-Decoupled Language-Image Pre-Training"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+]
+# Versions follow the reference environment (torch 2.8.0 / transformers 4.57.3,
+# python 3.10). flash-attn (2.8.3 in the reference env) must be installed
+# separately to match your CUDA/torch build:
+#   pip install flash-attn --no-build-isolation
+dependencies = [
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",        
+    "transformers>=4.57.3",      
+    "tokenizers>=0.22.2",
+    "safetensors>=0.7.0",
+    "accelerate>=1.12.0",
+    "einops>=0.6.1",
+    "numpy>=1.26",
+    "pillow>=10.0.0",
+    "packaging",
+    "requests>=2.31.0",
+    "datasets>=4.0.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "deepspeed>=0.14.4",
+    "wandb>=0.27.0",
+    "ninja",
+    "peft>=0.13.0",              
+]
+serve = [
+    "gradio",
+    "fastapi",
+    "uvicorn",
+    "shortuuid",
+]
+build = ["build", "twine"]
+
+[tool.setuptools.packages.find]
+include = ["sdlip*"]

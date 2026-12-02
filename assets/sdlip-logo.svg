@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 43">
+  <title>SdLIP logo</title>
+  <path d="M20 6 33 12.3v15.4L20 34 7 27.7V12.3L20 6Z" fill="none" stroke="#344054" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M7 12.3 20 18.7l13-6.4M20 18.7V34M20 6v12.7" fill="none" stroke="#344054" stroke-width="1.7" stroke-linejoin="round"/>
+  <rect x="4" y="4" width="11" height="11" rx="3" fill="#0064E0"/>
+  <rect x="25" y="25" width="11" height="11" rx="3" fill="#7A5195"/>
+</svg>
