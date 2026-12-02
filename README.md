@@ -43,7 +43,7 @@ one visual representation.
 MLLMs predominantly rely on CLIP-style vision encoders, but physical intelligence also demands strong spatial representations. **SdLIP** decouples these capabilities into two interacting token sets within a single encoder: a full set of patch tokens and a small set of learnable composer tokens. Composer tokens are aligned to language through captioning supervision, while patch tokens are preserved through spatial alignment with a pre-trained SSL backbone (DINOv3). The two token sets keep exchanging information through shared self-attention, so semantics and spatial structure reinforce each other instead of trading off. The result is a **frozen** vision encoder that transfers across dense prediction, multimodal understanding, spatial intelligence, and robotic manipulation.
 
 <p align="center">
-  <img width="100%" alt="Overview of SdLIP" src="./assets/framework.png">
+  <img width="100%" alt="Overview of SdLIP" src="./assets/intro.png">
 </p>
 
 ## 📰 News
