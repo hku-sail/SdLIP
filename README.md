@@ -48,6 +48,7 @@ MLLMs predominantly rely on CLIP-style vision encoders, but physical intelligenc
 
 ## 📰 News
 
+- **December 2, 2026:** The smaller version [SdLIP-Qwen3-2B-SI](https://huggingface.co/almoonysl/SdLIP-256px-Qwen3-2B-SI) is open-sourced. 67.4 on the VSI-Bench and inference speed of 3 FPS.
 - **December 2, 2026:** Paper and weights are released.
 
 ## 🔥 Highlights
